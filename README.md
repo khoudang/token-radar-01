@@ -1,5 +1,11 @@
 # Token Radar
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/khoudang/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/khoudang/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
+Entry for the [make.fun "Build the best token launch radar" bounty](https://make.fun/bounty/token-radar-01).
+
 A pre-token protocol radar for the make.fun `token-radar-01` bounty. Reads the sealed
 DefiLlama snapshot (`/input/snapshot.json`), scores every protocol that still records no token,
 and renders a sortable, filterable board ranked by an implied launch value.
