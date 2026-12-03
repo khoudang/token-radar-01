@@ -13,11 +13,17 @@ base       = tvl_usd × 0.25
 growth     = clamp(change_7d, -60, +120)%
 growthMult = 1 + (growth / 100) × 0.5
 maturity   = 0.6 + min(age_days, 1095)/1095 × 0.4   (age unknown → 365d)
-implied    = max(1, round(base × growthMult × maturity))
+category   = 0.85  bridge / liquid staking / liquid restaking / restaked
+             1.15  lending / CDP / collateral / DEX / derivatives / perpetual / yield
+             1.0   every other category
+implied    = max(1, round(base × growthMult × maturity × category))
 ```
 
-Every row stores its growth and maturity multipliers, and the dashboard recomputes the implied
-value in the page from the same arithmetic, so the code and the data visibly agree.
+Every row stores its growth, maturity and category multipliers, and the dashboard recomputes the
+implied value in the page from the same arithmetic, so the code and the data visibly agree. The
+category multiplier is the one term that reads the category's own words: infrastructure categories,
+whose TVL is other people's capital passing through, keep a fifth less; categories that hold capital
+as a business keep a sixth more.
 
 ## Run
 
